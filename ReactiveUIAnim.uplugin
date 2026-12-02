@@ -1,0 +1,29 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.1",
+	"FriendlyName": "Reactive UI Animation",
+	"Description": "Multithreaded Always-Forward procedural UI animation core with automatic reflection baking, live HotSwap, L1-cached Alpha LUT, bundled UI assets, and a native UMG Designer Timeline Editor.",
+	"Category": "User Interface",
+	"CreatedBy": "Dmytrii Berezhnyi",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "ReactiveUIAnim",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "ReactiveUIAnimEditor",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit"
+		}
+	]
+}
